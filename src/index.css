@@ -1,0 +1,7 @@
+* { margin: 0; padding: 0; }
+html, body, #root { min-height: 100vh; }
+body {
+  background: #0E1A38;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
